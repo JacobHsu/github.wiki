@@ -1,7 +1,7 @@
 Welcome to the github wiki!
 
 
-### Step 1: Install
+### Step 1: Installing TortoiseGit
 
 [TortoiseGit](https://tortoisegit.org/)
 
@@ -18,7 +18,7 @@ Welcome to the github wiki!
 下面有個「Save private key」，則是儲存私鑰。
 
 
-### Step 3: GitHub Add SSH Key
+### Step 3: Creating a SSH key for GitHub
 
 
 
