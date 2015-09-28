@@ -1,7 +1,7 @@
 Welcome to the github wiki!
 
 
-### Step 1: install
+### Step 1: Install
 
 [TortoiseGit](https://tortoisegit.org/)
 
