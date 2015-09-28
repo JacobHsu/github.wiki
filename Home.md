@@ -24,3 +24,17 @@ Welcome to the github wiki!
 ### Step 4: Cloning your own local repository with GitHub:
 
 Load Putty Key: your private key
+
+### Step 5: GitHub push requires username and password
+
+TortoiseGit連接github上不用每次輸入用戶名和密碼的方法
+
+當你配置好git後，在C:\Users\Administrator 目錄下有一個.gitconfig 的文件，
+裡面會有你先前配好的name 和email，只需在下面加一行
+`[credential]`
+     `helper = store`
+
+下次再輸入用戶名和密碼時，git就會記住，從而在在
+`C:\Users\Administrator\` 目錄下形成一個.git-credentials 文件，
+裡面就是保存的你的用戶名和密碼（注意是明文存儲！）
+
