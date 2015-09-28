@@ -21,4 +21,6 @@ Welcome to the github wiki!
 ### Step 3: Creating a SSH key for GitHub
 
 
+### Step 4: Cloning your own local repository with GitHub:
 
+Load Putty Key: your private key
