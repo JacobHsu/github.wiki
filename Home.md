@@ -38,3 +38,10 @@ TortoiseGit連接github上不用每次輸入用戶名和密碼的方法
 `C:\Users\Administrator\` 目錄下形成一個.git-credentials 文件，
 裡面就是保存的你的用戶名和密碼（注意是明文存儲！）
 
+
+###How do I tell Git for Windows where to find my private RSA key?
+You can specify the Key Location for Tortoisegit the following way:  
+- Open an Explorer Window.
+- Open the Contextmenu and Navigate `TortoiseGit > Settings`
+- In the now opened window Navigate to `Git > Remote`
+- Set the Path to your Putty Key in the corresponding Input Box. `Remote/origin/Putty Key:`
