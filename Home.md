@@ -45,3 +45,13 @@ You can specify the Key Location for Tortoisegit the following way:
 - Open the Contextmenu and Navigate `TortoiseGit > Settings`
 - In the now opened window Navigate to `Git > Remote`
 - Set the Path to your Putty Key in the corresponding Input Box. `Remote/origin/Putty Key:`
+
+###TortoiseGit
+TortoiseGit→ Switch/Checkout → develop   
+`git checkout <existing-branch>`  
+`git checkout develop`  
+
+TortoiseGit→ Fetch   
+`git fetch origin develop`  
+TortoiseGit→Pull  
+`git pull origin develop` 
