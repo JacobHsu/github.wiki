@@ -55,3 +55,9 @@ TortoiseGit→ Fetch
 `git fetch origin develop`  
 TortoiseGit→Pull  
 `git pull origin develop` 
+
+###Cmd
+
+`git branch`  
+`git fetch`   
+`git pull` 
