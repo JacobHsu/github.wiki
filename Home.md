@@ -58,6 +58,7 @@ TortoiseGit→Pull
 
 ###Cmd
 
+`git checkout <existing-branch>` 
 `git branch`  
 `git fetch`   
 `git pull` 
