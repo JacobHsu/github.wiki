@@ -1,0 +1,1 @@
+[How do I delete a Git branch with TortoiseGit?](http://stackoverflow.com/questions/9705534/how-do-i-delete-a-git-branch-with-tortoisegit)
