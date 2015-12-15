@@ -7,3 +7,7 @@ Portable console emulator for Windows
 
 按下 `Win+Alt+P` 開啟選項設定。  
 切換到 `Startup` 頁籤，設定 Specified named task 並選取 {cmd}，然後儲存設定。  
+
+How to I change disk drive in command prompt ?  
+type 'D:' and hit enter 
+obviously without the quotes  
