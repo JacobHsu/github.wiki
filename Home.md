@@ -20,11 +20,11 @@ Welcome to the github wiki!
 
 ### Step 3: Creating a SSH key for GitHub
 
-key 存取的位置
-C:\Users\User .ssh
+key 存取的位置  
+C:\Users\User .ssh  
 
-id_rsa
-id_rsa.pub
+id_rsa  
+id_rsa.pub  
 
 ### Step 4: Cloning your own local repository with GitHub:
 
