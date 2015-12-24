@@ -90,7 +90,7 @@ ssh-keygen -t rsa
 Done.
 
 
-https://github.com/settings/ssh
-add public key
-`C:\Users\User\.ssh id_rsa.pub`
-Your key associated with your GitHub account.
+https://github.com/settings/ssh  
+add public key  
+`C:\Users\User\.ssh id_rsa.pub`  
+Your key associated with your GitHub account.  
