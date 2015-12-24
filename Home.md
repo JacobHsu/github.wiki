@@ -67,3 +67,30 @@ TortoiseGit→Pull
 `git branch`  
 `git fetch`   
 `git pull` 
+
+
+###Git
+
+```bash
+Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+```
+
+>GitHub isn't able to authenticate you. So, either you aren't setup with an SSH key, because you haven't set one up on your machine, or your key isn't associated with your GitHub account.
+
+
+start a CMD window, type the following command:
+```bash
+set HOME=C:\Users\(you Windows username)
+ssh-keygen -t rsa
+```
+Done.
+
+
+https://github.com/settings/ssh
+add public key
+`C:\Users\User\.ssh id_rsa.pub`
+Your key associated with your GitHub account.
