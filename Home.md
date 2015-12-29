@@ -67,6 +67,7 @@ TortoiseGit→Pull
 `git branch`  
 `git fetch`   
 `git pull` 
+`git push origin gh-pages`  
 
 
 ###Git
