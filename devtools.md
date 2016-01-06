@@ -8,5 +8,5 @@ THE WEB'S SCAFFOLDING TOOL FOR MODERN WEBAPPS
 
 WebKit
 ---
-[phantomjs](http://phantomjs.org/)   
+[phantomjs](http://phantomjs.org/)
 Full web stack No browser required
