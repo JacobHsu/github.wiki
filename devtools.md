@@ -14,5 +14,5 @@ Full web stack No browser required
 
 Git
 ---
-[SourceTree]( https://www.sourcetreeapp.com/)  
+[SourceTree]( https://www.sourcetreeapp.com/) 
 A free Git & Mercurial client for Windows or Mac.  
