@@ -1,6 +1,8 @@
 [chrome-devtools](https://developers.google.com/web/tools/chrome-devtools/debug/console/console-ui)  
 [requestb.in] (http://requestb.in/) Inspect HTTP Requests  
 
+[Unicode编码转换] (http://tool.chinaz.com/Tools/unicode.aspx)
+
 Scaffolding
 ---
 [yeoman](http://yeoman.io) 
