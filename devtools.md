@@ -1,3 +1,7 @@
+[Trello](https://trello.com/) organize anything with anyone.   
+[Slack](https://slack.com/) messaging app for teams.  
+[Google Keep](https://keep.google.com/)  save your thoughts.
+
 [chrome-devtools](https://developers.google.com/web/tools/chrome-devtools/debug/console/console-ui)  
 [requestb.in] (http://requestb.in/) Inspect HTTP Requests  
 
