@@ -15,7 +15,7 @@
 	hideDotFiles = dotGitOnly
 ```
 
-repo
+Create a new repository on GitHub. repo
 
 ```
 [remote "origin"]
