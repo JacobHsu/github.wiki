@@ -1,3 +1,36 @@
+
+[Adding an existing project to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
+
+`git init`
+
+.git config
+```
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+	hideDotFiles = dotGitOnly
+```
+
+repo
+
+```
+[remote "origin"]
+	url = git@github.com:JacobHsu/xxx-xxx.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+	puttykeyfile = C:\\xxxx\\jacobprikey.ppk
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
+```
+
+
+
+
+
 `git branch` 列出目前有那些 branch 以及目前在那個 branch  
 `git branch <new_branch_name>` 建立本地 local branch  
 `git checkout <branch_name>` 切換 branch   
