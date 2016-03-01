@@ -21,7 +21,7 @@ Create a new repository on GitHub. repo
 [remote "origin"]
 	url = git@github.com:JacobHsu/xxx-xxx.git
 	fetch = +refs/heads/*:refs/remotes/origin/*
-	puttykeyfile = C:\\xxxx\\jacobprikey.ppk
+	puttykeyfile = C:\\xxxx\\yourkey.ppk
 [branch "master"]
 	remote = origin
 	merge = refs/heads/master
