@@ -3,8 +3,8 @@
 
 
 [Slack](https://slack.com/) messaging app for teams.  
-[Google Keep](https://keep.google.com/)  save your thoughts.
-[Airtable](https://airtable.com/) is a modern database created for everyone
+[Google Keep](https://keep.google.com/)  save your thoughts.  
+[Airtable](https://airtable.com/) is a modern database created for everyone.    
 
 [Heroku](https://www.heroku.com/) - A platform as a service (PaaS) that enables developers to build and run applications entirely in the cloud.    
 [Cloud9](https://c9.io) - Your development environment, in the cloud.    
