@@ -33,7 +33,11 @@ Full web stack No browser required
 Git
 ---
 [SourceTree]( https://www.sourcetreeapp.com/) 
-A free Git & Mercurial client for Windows or Mac.  
+A free Git & Mercurial client for Windows or Mac.   
+
+Presentation
+---
+[Reveal.js] (http://lab.hakim.se/reveal-js/#/) The HTML Presentation Framework
 
 
 Cloud
