@@ -39,3 +39,13 @@ fatal: Not a valid object name: 'master'
 要先commit一些東西,否則master是不存在的
 
 [連猴子都能懂的Git入門指南](https://backlogtool.com/git-guide/tw/intro/intro1_1.html)
+
+回復至最近一次commit
+`$ git reset --hard HEAD`
+
+只是要回復且不要commit 可以加 -n or --no-commit 
+`$ git revert -n commit_name`
+
+
+退版
+TortoiseGit / show log / Reset current branch "master" to this "pick pre commit"
