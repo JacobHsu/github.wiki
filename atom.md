@@ -8,3 +8,17 @@ atom-text-editor {
    font-size: 22px;
 }
 ```
+
+# Command
+
+[Atom command palette] (https://atom.io/packages/markdown-mindmap)
+
+`ctrl-shift-p`
+
+# Packages 
+
+[Markdown Mindmap package] (https://atom.io/packages/markdown-mindmap) 
++install / install Packages / search markdown-mindmap / Install
+
+Type`mind` in the Atom command palette to open a mindmap view of the current markdown file. 
+The full command name is `Markdown Mindmap: Toggle`.
