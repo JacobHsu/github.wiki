@@ -16,7 +16,7 @@ atom-text-editor {
 `ctrl-shift-p`
 
 # Packages 
-
+[Git-Plus] (https://atom.io/packages/git-plus)  
 [Markdown Mindmap package] (https://atom.io/packages/markdown-mindmap) 
 +install / install Packages / search markdown-mindmap / Install
 
@@ -24,7 +24,7 @@ Type`mind` in the Atom command palette to open a mindmap view of the current mar
 The full command name is `Markdown Mindmap: Toggle`.
 
 
-[Git-Plus] (https://atom.io/packages/git-plus)  
+
 
 # Discuss
 
