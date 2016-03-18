@@ -22,3 +22,8 @@ atom-text-editor {
 
 Type`mind` in the Atom command palette to open a mindmap view of the current markdown file. 
 The full command name is `Markdown Mindmap: Toggle`.
+
+# Discuss
+
+[Windows install location] (https://discuss.atom.io/t/windows-install-location/14100)  
+`C:\Users\Chris\AppData\Local\atom\app-0.166.0\atom.exe`  
