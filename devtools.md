@@ -35,6 +35,16 @@ Git
 [SourceTree]( https://www.sourcetreeapp.com/) 
 A free Git & Mercurial client for Windows or Mac.   
 
+Cmd
+---
+[Cmder](http://cmder.net/) 
+
+如何在系統右鍵選單出現 Cmer Here
+1.用管理員開啟命令提示字元  
+2.移動到Cmder的目錄  
+3.執行.\cmder.exe /REGISTER ALL
+
+  
 Backup
 ---
 [BackHub](https://backhub.co) - Back up and Archive your GitHub Repositories  
