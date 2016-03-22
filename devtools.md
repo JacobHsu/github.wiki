@@ -44,6 +44,10 @@ Cmd
 2.移動到Cmder的目錄  `cmder_mini`
 3.執行`.\cmder.exe /REGISTER ALL`
 
+
+Backend
+---
+[Firebase](https://www.firebase.com/)  is a cloud services provider and backend.  
   
 Backup
 ---
