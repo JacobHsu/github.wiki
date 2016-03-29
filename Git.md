@@ -49,3 +49,12 @@ fatal: Not a valid object name: 'master'
 
 退版
 TortoiseGit / show log / Reset current branch "master" to this "pick pre commit"
+
+
+# Samples
+
+`git clone git@github.com:JacobHsu/Project.git`  
+`cd Project\` 
+`git branch develop`  
+`git checkout develop` 
+`git status`  
