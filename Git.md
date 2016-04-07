@@ -62,6 +62,8 @@ TortoiseGit / show log / Reset current branch "master" to this "pick pre commit"
 
 ###TortoiseGit连接github不用每次输入用户名和密码的方法
 
+GitHub入門 [Part.2 工具安裝與環境配置](http://pulipuli.blogspot.tw/2013/02/github-part2.html)
+
 C:\Users\Administrator .gitconfig
 
 每次git clone 和push 都要输入用户名和密码。虽然安全，但在本机上每次都输有些麻烦，如何记住用户名和密码呢？
