@@ -77,3 +77,20 @@ C:\Users\Administrator .gitconfig
 这样以后再连接时，就不用再输入用户名和密码了！
 
 [Where does git config --global get written to?   ](http://stackoverflow.com/questions/2114111/where-does-git-config-global-get-written-to) 
+
+
+Stash
+---
+
+```git
+git stash list
+git status
+git rebase develop
+git pull
+git commit -a
+git rebase --continue
+git rebase --skip
+git st
+git stash list
+git stash drop
+```
