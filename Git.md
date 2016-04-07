@@ -94,3 +94,10 @@ git st
 git stash list
 git stash drop
 ```
+
+
+還原   
+`git branch -D develop`   
+`git checkout -b develop origin/develop`   
+切回 yourbranch繼續coding
+git checkout -b (branch名稱)
