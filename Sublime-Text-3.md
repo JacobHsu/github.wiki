@@ -55,6 +55,6 @@ Plugins
 [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
 用來產生註解的 Plugin
 
-[Emmet](http://docs.emmet.io/) — the essential toolkit for web-developers  
-`html:5` or `!` for an HTML5 doctype   `tab `
-`ul.nav >li*5` `tab `
+[Emmet](http://docs.emmet.io/) — the essential toolkit for web-developers    
+`html:5` or `!` for an HTML5 doctype   `tab `  
+`ul.nav >li*5` `tab `  
