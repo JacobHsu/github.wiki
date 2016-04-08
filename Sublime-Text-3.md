@@ -13,6 +13,42 @@ references -> Settings-User
 
 Hide Side Bar `Ctrl+K,Ctrl+B`
 
+File/ Open Folder /
+找程式碼 Folder/ right mouse / Finde in Folder
+
+* `ctrl + Shift + K` 刪除一行
+* `Ctrl + J`　複製行
+
+* `ctrl + Shift + D`  相當於 copy c copy v
+* 
+* `ctrl + G`  跳至指定行數
+
+* `Ctrl + Shift + H` HTML, CSS, JavaScript 格式化
+
+* `ctrl + P`  有用資料夾開可以快速查找
+ 
+* `ctrl + R`  可以快速查找檔案的function
+
+**HTML-CSS-JS Prettify**([GitHub](https://github.com/victorporof/Sublime-HTMLPrettify))
+
+需先安裝 [node.js](http://nodejs.org/) ，安裝此套件才會有作用。
+
+多控制點 `滑鼠點 + ctrl`
+
+快速文件切換 `ctrl + p`
+
+快捷鍵提示 `ctrl + shift + p`
+
+開關側邊攔 `Ctrl + k  Ctrl +B` 
+
+
+`ctrl + J` 合併兩行 
+`ctrl + L` 選擇當前行
+`shift + ctrl +enter` 在上一行新開一行
+`ctrl +enter` 在下一行新開一行
+`ctrl + shift 方向鍵` 單行快速移動
+
+
 Plugins
 ---
 
