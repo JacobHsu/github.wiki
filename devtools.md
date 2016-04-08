@@ -19,6 +19,10 @@
 
 [Unicode编码转换] (http://tool.chinaz.com/Tools/unicode.aspx)
 
+Debugger
+---
+[Facebook Open Graph 與 SEO 檢測器 (Debugger)](http://simular.co/tools/og/)  
+
 Scaffolding
 ---
 [yeoman](http://yeoman.io) 
