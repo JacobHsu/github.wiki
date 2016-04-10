@@ -29,6 +29,8 @@ File/ Open Folder /
  
 * `ctrl + R`  可以快速查找檔案的function
 
+* `ctrl + M`  可以快速找到結尾
+
 **HTML-CSS-JS Prettify**([GitHub](https://github.com/victorporof/Sublime-HTMLPrettify))
 
 需先安裝 [node.js](http://nodejs.org/) ，安裝此套件才會有作用。
