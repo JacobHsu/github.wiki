@@ -127,15 +127,15 @@ config
 
 [bitbucket](https://bitbucket.org/)
 ---
-1. Create Repo
-2. Bitbucket settings / ssh-keys/ Add Key 
+1. Create Repo  
+2. Bitbucket settings / ssh-keys/ Add Key   
 
-內容同 `C:\Users\User\.ssh\id_rsa.pub`
+內容同 `C:\Users\User\.ssh\id_rsa.pub`  
 
-3. 起始空專案 不給`branch` 也不給`clone` 必須先第一次commit才能正常clone
+3. 起始空專案 不給`branch` 也不給`clone` 必須先第一次commit才能正常clone  
 `git commit --allow-empty`
 
-4. `git clone https://JacobHsu@bitbucket.org/JacobHsu/selenium.git`  
+4. `git clone https://JacobHsu@bitbucket.org/JacobHsu/selenium.git`    
 此會要ssh key  
 `git clone git@bitbucket.org:JacobHsu/selenium.git`  
 此會要輸入帳號密碼  
