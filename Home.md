@@ -105,9 +105,9 @@ Your key associated with your GitHub account.
 
 `C:\Users\User\.ssh\id_rsa.pub`
 
-內容對應 ssh-keys設定 (public key)
-https://github.com/settings/keys
-https://bitbucket.org/account/user/JacobHsu/ssh-keys/
+內容對應 ssh-keys設定 (public key)  
+https://github.com/settings/keys  
+https://bitbucket.org/account/user/JacobHsu/ssh-keys/  
 
 
 #.git
