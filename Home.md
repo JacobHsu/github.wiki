@@ -18,6 +18,9 @@ Welcome to the github wiki!
 上面是公鑰的OpenSSH authorized_keys版本，要把它加入GitHub中；
 下面有個「Save private key」，則是儲存私鑰。
 
+for bitbucket
+https://bitbucket.org/account/user/JacobHsu/ssh-keys/
+[Add an SSH key to an account](https://confluence.atlassian.com/bitbucket/add-an-ssh-key-to-an-account-302811853.html)
 
 ### Step 3: Creating a SSH key for GitHub
 
