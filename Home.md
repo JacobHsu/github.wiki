@@ -1,5 +1,9 @@
 Welcome to the github wiki!
 
+空專案 不給branch 必須先第一次commit才能正常clone
+`git commit --allow-empty`
+
+
 [bitbucket](https://bitbucket.org/)
 
 ### Step 1: Installing TortoiseGit
