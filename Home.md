@@ -96,3 +96,14 @@ https://github.com/settings/ssh
 add public key  
 `C:\Users\User\.ssh id_rsa.pub`  
 Your key associated with your GitHub account.  
+
+
+#.git
+
+config
+```
+[remote "origin"]
+	url = git@github.com:JacobHsu/project.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+	puttykeyfile = C:\\Dropbox\\Git\\yourprivatekey.pp
+```
