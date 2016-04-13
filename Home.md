@@ -12,9 +12,6 @@ Welcome to the github wiki!
 
 
 
-
-[bitbucket](https://bitbucket.org/)
-
 ### Step 1: Installing TortoiseGit
 
 [TortoiseGit](https://tortoisegit.org/) 
@@ -132,3 +129,11 @@ config
 	fetch = +refs/heads/*:refs/remotes/origin/*
 	puttykeyfile = C:\\Dropbox\\Git\\yourprivatekey.pp
 ```
+
+
+[bitbucket](https://bitbucket.org/)
+---
+Create Repo
+Bitbucket settings / ssh-keys/ Add Key 
+
+內容同 `C:\Users\User\.ssh\id_rsa.pub`
