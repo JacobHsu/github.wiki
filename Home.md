@@ -1,5 +1,12 @@
 Welcome to the github wiki!
 
+
+`git clone https://JacobHsu@bitbucket.org/JacobHsu/selenium.git`
+此會要ssh key
+`git clone git@bitbucket.org:JacobHsu/selenium.git`
+此會要輸入帳號密碼
+
+
 空專案 不給branch 必須先第一次commit才能正常clone
 `git commit --allow-empty`
 
