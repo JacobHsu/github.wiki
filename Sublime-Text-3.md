@@ -43,7 +43,7 @@ File/ Open Folder /
 
 開關側邊攔 `Ctrl + k  Ctrl +B` 
 
-
+`雙擊 Alt+F3` 所有字符替換
 `ctrl + J` 合併兩行 
 `ctrl + L` 選擇當前行
 `shift + ctrl +enter` 在上一行新開一行
