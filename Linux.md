@@ -1,3 +1,3 @@
-`top`
-`ps aux`
-`ifconfig`
+`top`  
+`ps aux`  
+`ifconfig`  
