@@ -54,6 +54,7 @@ File/ Open Folder /
 Plugins
 ---
 [Package Control](https://packagecontrol.io/installation#st3)
+`ctrl+shift+p`→ `install package`
 
 [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
 用來產生註解的 Plugin
