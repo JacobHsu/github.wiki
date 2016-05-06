@@ -3,7 +3,7 @@
 ![a-successful-git-branching-model](http://nvie.com/img/git-model@2x.png)
 
 
-主要分支  
+[主要分支](https://ihower.tw/blog/archives/5140)  
 * master: 永遠處在 production-ready 狀態
 * develop: 最新的下次發佈開發狀態
 
