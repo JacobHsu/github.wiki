@@ -7,6 +7,8 @@
 * master: 永遠處在 production-ready 狀態
 * develop: 最新的下次發佈開發狀態
 
+[git-flow-cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/)  
+
 [Adding an existing project to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
 
 `git init`
