@@ -3,6 +3,10 @@
 ![a-successful-git-branching-model](http://nvie.com/img/git-model@2x.png)
 
 
+主要分支  
+* master: 永遠處在 production-ready 狀態
+* develop: 最新的下次發佈開發狀態
+
 [Adding an existing project to GitHub using the command line](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
 
 `git init`
