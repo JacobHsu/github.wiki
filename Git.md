@@ -33,7 +33,7 @@ Create a new repository on GitHub. repo
 
 
 
-
+加入 `.gitignore` 中來讓 Git 忽略他們
 
 `git branch` 列出目前有那些 branch 以及目前在那個 branch  
 `git branch <new_branch_name>` 建立本地 local branch  
