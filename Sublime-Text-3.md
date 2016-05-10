@@ -66,5 +66,5 @@ Plugins
 `html:5` or `!` for an HTML5 doctype   `tab `  
 `ul.nav >li*5` `tab `  
 
-[HTML-CSS-JS Prettify](https://packagecontrol.io/packages/HTML-CSS-JS%20Prettify) 
-[Evernote](https://packagecontrol.io/packages/Evernote)
+[HTML-CSS-JS Prettify](https://packagecontrol.io/packages/HTML-CSS-JS%20Prettify)  
+[Evernote](https://packagecontrol.io/packages/Evernote)  
