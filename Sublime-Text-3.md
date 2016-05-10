@@ -11,6 +11,9 @@ references -> Settings-User
 
 ```
 
+[Package Control](https://sublime.wbond.net/) 套件
+
+
 Hide Side Bar `Ctrl+K,Ctrl+B`
 
 File/ Open Folder /
