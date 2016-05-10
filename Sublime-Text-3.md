@@ -67,4 +67,4 @@ Plugins
 `ul.nav >li*5` `tab `  
 
 [HTML-CSS-JS Prettify](https://packagecontrol.io/packages/HTML-CSS-JS%20Prettify)  
-[Evernote](https://packagecontrol.io/packages/Evernote)  
+[Evernote](https://packagecontrol.io/packages/Evernote)  [#How](http://www.jianshu.com/p/0add426fdd26)
