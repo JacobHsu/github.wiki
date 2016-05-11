@@ -67,11 +67,12 @@ Plugins
 `ul.nav >li*5` `tab `  
 
 [HTML-CSS-JS Prettify](https://packagecontrol.io/packages/HTML-CSS-JS%20Prettify)  
-[Evernote](https://packagecontrol.io/packages/Evernote)  [#How](http://www.jianshu.com/p/0add426fdd26)
-
+[Evernote](https://packagecontrol.io/packages/Evernote)  [#How](http://www.jianshu.com/p/0add426fdd26)  
+[PlantUML for Sublime](https://github.com/jvantuyl/sublime_diagram_plugin) [#How](http://www.jianshu.com/p/e92a52770832#)  
 
 ### PlantUML
 
+PlantUML依賴`Graphviz`，故先安裝：[graphviz](http://www.graphviz.org/Download_windows.php)
 
 Sublime Text 的集成使用的是sublime_diagram_plugin因為默認的包管理中沒有，[所以需要自己添加源。](http://blog.javachen.com/2016/02/29/plantuml-install-and-usage.html)
 
