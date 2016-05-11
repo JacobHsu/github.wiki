@@ -82,3 +82,18 @@ Sublime Text 的集成使用的是sublime_diagram_plugin因為默認的包管理
 輸入`install package`找到`Package Control:Install Package`  
 等待列表加載完畢，輸入`diagram`找到`sublime_diagram_plugin` 安裝  
 重啟Sublime Text  
+
+
+為了簡化使用,可以在 Sublime 中配置的快捷鍵。打開 `Preferences -> Key Binding - User`,添加一個快捷鍵:
+```
+{ "keys": ["alt+d"], "command": "display_diagrams"}
+```
+`Alt + d` 來生成 PlantUML 圖片
+
+
+最後檢驗一下工作安裝是否正確。打開 Sublime 輸入：
+````
+Bob -> Alice : Hello, how are you
+Alice -> Bob : Fine, thank you, and you?
+```
+選中這些文本內容,按`Alt + d` 會在當前工作目錄下生成這個圖片文件,同時自動彈出窗口顯示圖片。
