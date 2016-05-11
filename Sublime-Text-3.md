@@ -68,3 +68,16 @@ Plugins
 
 [HTML-CSS-JS Prettify](https://packagecontrol.io/packages/HTML-CSS-JS%20Prettify)  
 [Evernote](https://packagecontrol.io/packages/Evernote)  [#How](http://www.jianshu.com/p/0add426fdd26)
+
+
+### PlantUML
+
+
+Sublime Text 的集成使用的是sublime_diagram_plugin因為默認的包管理中沒有，[所以需要自己添加源。](http://blog.javachen.com/2016/02/29/plantuml-install-and-usage.html)
+
+使用 `Command-Shift-P` 打開 `Command Palette`
+輸入 `add repository` 找到 `Package Control:Add Repository` 在下方出現的輸入框中輸入 `https://github.com/jvantuyl/sublime_diagram_plugin.git`， 然後回車
+等待添加完成後再次使用`Command-Shift-P`打開Command Palette
+輸入`install package`找到`Package Control:Install Package`
+等待列表加載完畢，輸入`diagram`找到`sublime_diagram_plugin` 安裝
+重啟Sublime Text
