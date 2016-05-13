@@ -5,3 +5,7 @@ You have to put `/show` a after the URL you're working on:
 
 https://jsfiddle.net/m7sgaron  
 `https://jsfiddle.net/m7sgaron/show/`
+
+[How to save and download JSFiddle code](https://sirusdark.wordpress.com/2014/04/10/how-to-save-and-download-jsfiddle-code/)  
+`/embedded/result/`  
+`https://jsfiddle.net/m7sgaron/embedded/result/`  
