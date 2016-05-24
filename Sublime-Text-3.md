@@ -70,6 +70,13 @@ Plugins
 [Evernote](https://packagecontrol.io/packages/Evernote)  [#How](http://www.jianshu.com/p/0add426fdd26)  
 [PlantUML for Sublime](https://github.com/jvantuyl/sublime_diagram_plugin) [#How](http://www.jianshu.com/p/e92a52770832#)  
 
+
+
+### Evernote
+
+`ctrl+e, ctrl+o`後，會打開印象筆記，  
+按`ctrl+s`會將筆記保存並且同步到印象筆記。  
+
 ### PlantUML
 
 PlantUML依賴`Graphviz`，故先安裝：[graphviz](http://www.graphviz.org/Download_windows.php)
