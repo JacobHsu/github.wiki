@@ -51,6 +51,21 @@ Cmd
 3.執行`.\cmder.exe /REGISTER ALL`
 
 
+>...loper\cmder_mini/vendor/clink-completions/npm_prompt.lua:11: attempt to concatenate local 'package) nil valu  
+C:\Users\User\todos {git}{hg}  
+
+[npm_prompt.lua:11: attempt to concatenate local 'package_version' (a nil value) ](https://github.com/cmderdev/cmder/issues/700)
+
+修改`CMDER_HOME\vendor\clink-completions\npm_prompt.lua`文件
+```
+local package_name = string.match(package_info, '"name"%s*:%s*"(.-)"')
+ +            or "<invalid_name>"
+ 	          
+local package_version = string.match(package_info, '"version"%s*:%s*"(.-)"')
+ +            or "<invalid_version>"
+```
+重啟cmder  
+
 Backend
 ---
 [Firebase](https://www.firebase.com/)  is a cloud services provider and backend.  
