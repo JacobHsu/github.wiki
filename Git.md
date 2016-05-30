@@ -111,3 +111,7 @@ git stash drop
 `git checkout -b develop origin/develop`   
 切回 yourbranch繼續coding
 git checkout -b (branch名稱)
+
+
+強制恢復到上一版本  
+`$ git reset --hard HEAD~1`  
