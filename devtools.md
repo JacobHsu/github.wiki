@@ -66,6 +66,10 @@ local package_version = string.match(package_info, '"version"%s*:%s*"(.-)"')
 ```
 重啟cmder  
 
+
+設定以系統管理者身分執行
+
+click on the cmder title bar, settings for ConEmu, `startup` and change the `{cmd}` box to say `{AdminPowerShell}`  
 Backend
 ---
 [Firebase](https://www.firebase.com/)  is a cloud services provider and backend.  
