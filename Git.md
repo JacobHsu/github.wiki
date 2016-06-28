@@ -115,3 +115,5 @@ git checkout -b (branch名稱)
 
 強制恢復到上一版本  
 `$ git reset --hard HEAD~1`  
+
+[30分钟Git命令入门](http://www.codeceo.com/article/git-30-miniute.html)
