@@ -118,5 +118,8 @@ git checkout -b (branch名稱)
 
 [30分钟Git命令入门](http://www.codeceo.com/article/git-30-miniute.html)
 
-[儲藏 (Stashing)] (https://git-scm.com/book/zh-tw/v1/Git-%E5%B7%A5%E5%85%B7-%E5%84%B2%E8%97%8F-Stashing)
-`git stash save --include-untracked`
+[儲藏 (Stashing)] (https://git-scm.com/book/zh-tw/v1/Git-%E5%B7%A5%E5%85%B7-%E5%84%B2%E8%97%8F-Stashing)  
+
+`$ git stash save --include-untracked`  
+`$ git stash list ` 
+`$ git stash apply `
