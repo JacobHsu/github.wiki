@@ -1,5 +1,7 @@
 [Trello](https://trello.com/) organize anything with anyone.  
 [Pomello](https://chrome.google.com/webstore/detail/pomello/ahjnfakocpfoocnncbgmondnnnlfjide?hl=zh-TW&utm_source=chrome-ntp-launcher) Pomodoro meets Trello  
+[Elegantt](https://elegantt.com/) Awesome Gantt charts for Trello
+
 [Asana](https://asana.com/) is the easiest way for teams to track their work
 
 
