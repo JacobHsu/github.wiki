@@ -99,7 +99,7 @@ Stash
 git stash list
 git status
 git rebase develop
-git pull
+git pull   (pull = fetch + merge)  
 git commit -a
 git rebase --continue
 git rebase --skip
