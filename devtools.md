@@ -6,6 +6,7 @@
 
 
 [Slack](https://slack.com/) messaging app for teams.  
+[Dropbox Paper](https://www.dropbox.com/paper) Capture and build on ideas together  
 [Google Keep](https://keep.google.com/)  save your thoughts.  
 [Airtable](https://airtable.com/) is a modern database created for everyone.    
 
