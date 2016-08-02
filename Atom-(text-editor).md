@@ -9,6 +9,9 @@ atom-text-editor {
 }
 ```
 
+自動換行問題  
+File->Settings下將`Soft Wrap`選項的勾打上  
+
 # Command
 
 [Atom command palette] (https://atom.io/packages/markdown-mindmap)
