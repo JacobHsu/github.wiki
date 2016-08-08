@@ -68,9 +68,9 @@ Plugins
 
 [HTML-CSS-JS Prettify](https://packagecontrol.io/packages/HTML-CSS-JS%20Prettify)  
 [Evernote](https://packagecontrol.io/packages/Evernote)  [#How](http://www.jianshu.com/p/0add426fdd26)  
-[PlantUML for Sublime](https://github.com/jvantuyl/sublime_diagram_plugin) [#How](http://www.jianshu.com/p/e92a52770832#)  
+[PlantUML for Sublime](https://github.com/jvantuyl/sublime_diagram_plugin) [#How](http://www.jianshu.com/p/e92a52770832#)   
 
-
+[livestyle](http://livestyle.io/)  
 
 ### Evernote
 
