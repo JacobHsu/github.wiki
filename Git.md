@@ -4,7 +4,9 @@ TortoiseGit , [git-for-windows](https://git-for-windows.github.io/)
 [Generating an SSH key](https://help.github.com/articles/generating-an-ssh-key/)
 [generate a new SSH key.](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 
-`C:\Users\USER\.ssh `  id_rsa  id_rsa.pub  
+`C:\Users\USER\.ssh `  
+`id_rsa` private key  
+`id_rsa.pub`  public key  
 
 [設定SSH連接](https://backlogtool.com/git-guide/tw/reference/ssh.html#sec1)  
 當TortoiseGit安裝完之後就可以在裡面找到Puttygen，這是建立金鑰的工具。
