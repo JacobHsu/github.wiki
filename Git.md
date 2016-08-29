@@ -1,3 +1,11 @@
+# Installation
+
+TortoiseGit , [git-for-windows](https://git-for-windows.github.io/)  
+[Generating an SSH key](https://help.github.com/articles/generating-an-ssh-key/)
+[generate a new SSH key.](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+
+`C:\Users\USER\.ssh `  id_rsa  id_rsa.pub
+
 [連猴子都能懂的Git入門指南](https://backlogtool.com/git-guide/tw/intro/intro2_1.html)  
 [30 天精通 Git 版本控管](http://ithelp.ithome.com.tw/articles/10132333)  
 [First Aid Git](http://firstaidgit.io/)  集合了很多經常被問到的Git問題  
