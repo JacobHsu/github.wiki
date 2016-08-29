@@ -8,9 +8,11 @@ TortoiseGit , [git-for-windows](https://git-for-windows.github.io/)
 `id_rsa` private key  
 `id_rsa.pub`  public key  
 
-clone新專案 新增授權 `known_hosts`
-
 `id_rsa.pub內容` 加入GitHub中 Personal Settings / SSH and GPG keys / New SSH key
+
+clone新專案 新增授權 `known_hosts` 成功專案正確下載
+
+
 
 [設定SSH連接](https://backlogtool.com/git-guide/tw/reference/ssh.html#sec1)  
 當TortoiseGit安裝完之後就可以在裡面找到Puttygen，這是建立金鑰的工具。
