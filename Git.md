@@ -30,14 +30,6 @@ Run
 [設定SSH連接](https://backlogtool.com/git-guide/tw/reference/ssh.html#sec1)  
 當TortoiseGit安裝完之後就可以在裡面找到Puttygen，這是建立金鑰的工具。
 
-Puttygen建立金鑰 
-
-文字框是公鑰的OpenSSH authorized_keys版本 將內容取代`id_rsa.pub`  
-Adding a new SSH key to your GitHub account `id_rsa.pub`
-加入GitHub中 Personal Settings / SSH and GPG keys / New SSH key
-
-Save private key（儲存私鑰） 保存好
-
 
 sshkey的id__rsa在Windows下的TortoiseGit沒法直接用，
 得先用PuTTY轉成ppk格式；方法如下：
@@ -46,6 +38,8 @@ sshkey的id__rsa在Windows下的TortoiseGit沒法直接用，
 選擇原本的id__rsa檔案；  
 載入成功後，點選 Actions :: Save the generated key :: Save private key  
 儲存成id__rsa.ppk；完成收工。  
+
+
 
 [連猴子都能懂的Git入門指南](https://backlogtool.com/git-guide/tw/intro/intro2_1.html)  
 [30 天精通 Git 版本控管](http://ithelp.ithome.com.tw/articles/10132333)  
