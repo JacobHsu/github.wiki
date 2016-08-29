@@ -24,6 +24,8 @@ Run
   git config --global user.name "Your Name"
 ```
 
+`git push`  
+
 
 [設定SSH連接](https://backlogtool.com/git-guide/tw/reference/ssh.html#sec1)  
 當TortoiseGit安裝完之後就可以在裡面找到Puttygen，這是建立金鑰的工具。
