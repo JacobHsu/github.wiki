@@ -41,11 +41,11 @@ Save private key（儲存私鑰） 保存好
 
 sshkey的id__rsa在Windows下的TortoiseGit沒法直接用，
 得先用PuTTY轉成ppk格式；方法如下：
-> 開啟TortoiseGit內附的PuTTY KeyGen程式；
-點選 Actions :: Load an existing private key file :: Load
-選擇原本的id__rsa檔案；
-載入成功後，點選 Actions :: Save the generated key :: Save private key
-儲存成id__rsa.ppk；完成收工。
+> 開啟TortoiseGit內附的PuTTY KeyGen程式；  
+點選 Actions :: Load an existing private key file :: Load  
+選擇原本的id__rsa檔案；  
+載入成功後，點選 Actions :: Save the generated key :: Save private key  
+儲存成id__rsa.ppk；完成收工。  
 
 [連猴子都能懂的Git入門指南](https://backlogtool.com/git-guide/tw/intro/intro2_1.html)  
 [30 天精通 Git 版本控管](http://ithelp.ithome.com.tw/articles/10132333)  
