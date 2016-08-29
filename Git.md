@@ -5,6 +5,20 @@ TortoiseGit , [git-for-windows](https://git-for-windows.github.io/)
 [generate a new SSH key.](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 
 `C:\Users\USER\.ssh `  id_rsa  id_rsa.pub  
+
+[設定SSH連接](https://backlogtool.com/git-guide/tw/reference/ssh.html#sec1)  
+當TortoiseGit安裝完之後就可以在裡面找到Puttygen，這是建立金鑰的工具。
+
+Puttygen建立金鑰 
+
+文字框是公鑰的OpenSSH authorized_keys版本 將內容取代`id_rsa.pub`
+加入GitHub中 Personal Settings / SSH and GPG keys / New SSH key
+
+Save private key（儲存私鑰） 保存好
+
+
+
+
 Adding a new SSH key to your GitHub account `id_rsa.pub`
 
 [連猴子都能懂的Git入門指南](https://backlogtool.com/git-guide/tw/intro/intro2_1.html)  
