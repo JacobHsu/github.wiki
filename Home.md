@@ -28,6 +28,7 @@ https://bitbucket.org/account/user/JacobHsu/ssh-keys/
 [Add an SSH key to an account](https://confluence.atlassian.com/bitbucket/add-an-ssh-key-to-an-account-302811853.html)
 
 ### Step 3: Creating a SSH key for GitHub
+[generate a new SSH key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)  
 
 key 存取的位置  
 C:\Users\User .ssh  
