@@ -12,6 +12,17 @@ TortoiseGit , [git-for-windows](https://git-for-windows.github.io/)
 
 clone新專案 新增授權 `known_hosts` 成功專案正確下載
 
+```
+C:\Users\USER\git-test (master)
+λ git commit
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+```
 
 
 [設定SSH連接](https://backlogtool.com/git-guide/tw/reference/ssh.html#sec1)  
