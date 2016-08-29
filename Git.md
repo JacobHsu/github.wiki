@@ -11,7 +11,7 @@ TortoiseGit , [git-for-windows](https://git-for-windows.github.io/)
 
 Puttygen建立金鑰 
 
-文字框是公鑰的OpenSSH authorized_keys版本 將內容取代`id_rsa.pub`
+文字框是公鑰的OpenSSH authorized_keys版本 將內容取代`id_rsa.pub`  
 加入GitHub中 Personal Settings / SSH and GPG keys / New SSH key
 
 Save private key（儲存私鑰） 保存好
