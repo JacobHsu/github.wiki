@@ -41,12 +41,12 @@ sshkey的id__rsa在Windows下的TortoiseGit沒法直接用，
 
 ### Tortoisegit 
 
-How do I tell Git for Windows where to find my private RSA key?
-You can specify the Key Location for Tortoisegit the following way:
-Open an Explorer Window.
-Open the Contextmenu and Navigate `TortoiseGit > Settings`
-In the now opened window Navigate to `Git > Remote`
-Set the Path to your Putty Key in the corresponding Input Box. `load privatekey.ppk`
+How do I tell Git for Windows where to find my private RSA key?  
+You can specify the Key Location for Tortoisegit the following way:  
+Open an Explorer Window.   
+Open the Contextmenu and Navigate `TortoiseGit > Settings`  
+In the now opened window Navigate to `Git > Remote`  
+Set the Path to your Putty Key in the corresponding Input Box. `load privatekey.ppk`  
 
 
 [連猴子都能懂的Git入門指南](https://backlogtool.com/git-guide/tw/intro/intro2_1.html)  
