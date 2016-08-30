@@ -48,6 +48,15 @@ Open the Contextmenu and Navigate `TortoiseGit > Settings`
 In the now opened window Navigate to `Git > Remote`  
 Set the Path to your Putty Key in the corresponding Input Box. `load privatekey.ppk`  
 
+### .git
+
+config
+```
+[remote "origin"]
+	url = git@github.com:JacobHsu/git-test.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+	puttykeyfile = C:\\Users\\USER\\git\\privatekey.ppk
+```
 
 [連猴子都能懂的Git入門指南](https://backlogtool.com/git-guide/tw/intro/intro2_1.html)  
 [30 天精通 Git 版本控管](http://ithelp.ithome.com.tw/articles/10132333)  
