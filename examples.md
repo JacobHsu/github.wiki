@@ -1,0 +1,1 @@
+[elFinder](http://studio-42.github.io/elFinder) is an open-source file manager for web
