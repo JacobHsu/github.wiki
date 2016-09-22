@@ -187,3 +187,9 @@ git checkout -b (branch名稱)
 `$ git stash save --include-untracked`    
 `$ git stash list `   
 `$ git stash apply `  
+
+
+### Changing git commit message after push
+
+`git commit --amend -m "New commit message"`  
+`git push --force origin <BRANCH-NAME>`  
