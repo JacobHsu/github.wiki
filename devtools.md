@@ -25,6 +25,11 @@
 
 [Unicode编码转换] (http://tool.chinaz.com/Tools/unicode.aspx)
 
+# Docs
+
+### UML
+[PlantUML Gizmo - Google Docs add-on](https://chrome.google.com/webstore/detail/plantuml-gizmo/gkhhgpmifdpiagjagcbconfnnhkmomnp)  
+
 # online IDE
 
 http://ideone.com/  
