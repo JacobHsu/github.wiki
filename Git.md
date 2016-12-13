@@ -58,6 +58,8 @@ config
 	puttykeyfile = C:\\Users\\USER\\git\\privatekey.ppk
 ```
 
+> url = https://github.com/JacobHsu/git-test.git 此會詢問帳密
+
 [連猴子都能懂的Git入門指南](https://backlogtool.com/git-guide/tw/intro/intro2_1.html)  
 [30 天精通 Git 版本控管](http://ithelp.ithome.com.tw/articles/10132333)  
 [First Aid Git](http://firstaidgit.io/)  集合了很多經常被問到的Git問題  
