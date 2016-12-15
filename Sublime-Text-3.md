@@ -12,6 +12,7 @@ references -> Settings-User
 ```
 [How to show .gitignore file in the sidebar in Sublime Text 2/3](http://superuser.com/questions/623157/how-to-show-gitignore-file-in-the-sidebar-in-sublime-text-2-3)  
 > `Sublime Text > Preference > Settings - User`  
+
 ```
 {
     "folder_exclude_patterns": [".svn", ".hg", "CVS"]
