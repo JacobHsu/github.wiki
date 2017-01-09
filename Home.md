@@ -2,6 +2,7 @@ Welcome to the github wiki!
 
 https://guides.github.com/  
 
+[Emoji](http://www.webpagefx.com/tools/emoji-cheat-sheet/)  
 
 
 
