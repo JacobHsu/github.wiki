@@ -27,6 +27,9 @@
 
 # Docs
 
+[hackpad](https://hackpad.com/)  
+[hackmd](https://hackmd.io/)  
+
 ### UML
 [PlantUML Gizmo - Google Docs add-on](https://chrome.google.com/webstore/detail/plantuml-gizmo/gkhhgpmifdpiagjagcbconfnnhkmomnp)  
 
