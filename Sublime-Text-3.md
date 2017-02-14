@@ -113,3 +113,6 @@ Bob -> Alice : Hello, how are you
 Alice -> Bob : Fine, thank you, and you?
 ```
 選中這些文本內容,按`Alt + d` 會在當前工作目錄下生成這個圖片文件,同時自動彈出窗口顯示圖片。
+
+預設Tab縮排空間四個變二個   
+> 「Preferences/Settings-User」 「tab_size」4改成2 重新啟動
