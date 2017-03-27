@@ -1,4 +1,4 @@
-[Sublime Text 3] (https://www.sublimetext.com/3)
+[Sublime Text 3](https://www.sublimetext.com/3)
 ---
 
 [Sublime Text 3 新手上路：必要的安裝、設定與基本使用教學] (http://blog.miniasp.com/post/2014/01/06/Useful-tool-Sublime-Text-3-Quick-Start.aspx)
@@ -10,6 +10,18 @@ references -> Settings-User
 }
 
 ```
+
+配置tab為4個空格
+```
+Preference-defalut:
+// The number of spaces a tab is considered equal to
+“tab_size”: 4,
+// Set to true to insert spaces when tab is pressed
+“translate_tabs_to_spaces”: true,
+```
+
+
+
 [How to show .gitignore file in the sidebar in Sublime Text 2/3](http://superuser.com/questions/623157/how-to-show-gitignore-file-in-the-sidebar-in-sublime-text-2-3)  
 > `Sublime Text > Preference > Settings - User`  
 
