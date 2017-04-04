@@ -1,4 +1,4 @@
-Welcome to the github wiki!
+[Explore GitHub](https://github.com/trending)
 
 https://guides.github.com/  
 
