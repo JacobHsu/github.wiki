@@ -78,6 +78,7 @@ Cmd
 3.執行`.\cmder.exe /REGISTER ALL`  
 
 
+
 >...loper\cmder_mini/vendor/clink-completions/npm_prompt.lua:11: attempt to concatenate local 'package) nil valu  
 C:\Users\User\todos {git}{hg}  
 
