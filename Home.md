@@ -4,13 +4,6 @@ https://guides.github.com/
 
 [Emoji](http://www.webpagefx.com/tools/emoji-cheat-sheet/)  
 
-[Generating an SSH Key on Windows](https://support.automaticsync.com/hc/en-us/articles/202357115-Generating-an-SSH-Key-on-Windows) - using Git
-
-C:\Users\User .ssh  
-```
-id_rsa  
-id_rsa.pub  
-```
 
 # News
 
