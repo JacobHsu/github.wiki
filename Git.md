@@ -8,6 +8,7 @@
 Open Git Bash. `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
 成功的話在.ssh下會生成 id_rsa id_rsa.pub
+
 `C:\Users\USER\.ssh `  
 `id_rsa` private key  
 `id_rsa.pub`  public key  
