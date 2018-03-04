@@ -1,9 +1,13 @@
 # Installation
 
-TortoiseGit , [git-for-windows](https://git-for-windows.github.io/)  
+安裝 [git-for-windows](https://git-for-windows.github.io/)  
+
 [Generating an SSH key](https://help.github.com/articles/generating-an-ssh-key/)
 [generate a new SSH key.](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 
+Open Git Bash. `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+
+成功的話在.ssh下會生成 id_rsa id_rsa.pub
 `C:\Users\USER\.ssh `  
 `id_rsa` private key  
 `id_rsa.pub`  public key  
@@ -12,6 +16,7 @@ TortoiseGit , [git-for-windows](https://git-for-windows.github.io/)
 
 clone新專案 新增授權 `known_hosts` 成功專案正確下載
 
+TortoiseGit 
 ```
 C:\Users\USER\git-test (master)
 λ git commit
