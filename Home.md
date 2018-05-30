@@ -134,6 +134,8 @@ config
 [bitbucket](https://bitbucket.org/)
 ---
 Add SSH key   `C:\Users\Jacobhsu\.ssh\id_rsa.pub`  
+初始專案不要為空 線上創建.gitignore再clone
+
 
 Create Repo  
 Bitbucket settings / ssh-keys/ Add Key   
