@@ -133,6 +133,8 @@ config
 
 [bitbucket](https://bitbucket.org/)
 ---
+Add SSH key   `C:\Users\Jacobhsu\.ssh\id_rsa.pub`  
+
 Create Repo  
 Bitbucket settings / ssh-keys/ Add Key   
 
