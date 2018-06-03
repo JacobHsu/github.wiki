@@ -17,7 +17,24 @@ Open Git Bash. `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
 clone新專案 新增授權 `known_hosts` 成功專案正確下載
 
-TortoiseGit 
+
+# Usage
+
+通常我們提交git的時候都是
+```
+git add .
+git commit -m "some str"
+git push
+```
+
+這三步，而實際上，你只需要兩條命令就夠了，除非有新的文件要被添加進去。
+```
+git commit -am "some str"
+git push
+```
+
+
+# TortoiseGit 
 ```
 C:\Users\USER\git-test (master)
 λ git commit
