@@ -1,9 +1,14 @@
+
 [Explore GitHub](https://github.com/trending)
 
 https://guides.github.com/  
 
 [Emoji](http://www.webpagefx.com/tools/emoji-cheat-sheet/)  
 
+
+
+https://nvie.com/posts/a-successful-git-branching-model/
+![git-model](https://nvie.com/img/git-model@2x.png)
 
 # News
 
