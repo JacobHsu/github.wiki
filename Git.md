@@ -1,3 +1,7 @@
+Git 版本控制系統(3) 還沒push 前可以做的事
+
+`git reset HEAD^` 就會回到前一版本(一個^表示是前一版)，並把其中的 changes 繼續留在 working tree 中。適合發現前一次 commit 有問題或是想要修改 commit log，可以修改後再重新 commit。
+
 # Installation
 
 安裝 [git-for-windows](https://git-for-windows.github.io/)  
